@@ -1,0 +1,31 @@
+{
+    "id": "07D032F3",
+    "path": "C:/Users/Boody/R Programming/project-template/report.qmd",
+    "project_path": "report.qmd",
+    "type": "quarto_markdown",
+    "hash": "3628778132",
+    "contents": "",
+    "dirty": false,
+    "created": 1695835183236.0,
+    "source_on_save": false,
+    "relative_order": 1,
+    "properties": {
+        "source_window_id": "",
+        "Source": "Source",
+        "cursorPosition": "479,32",
+        "scrollLine": "460",
+        "rmdVisualMode": "false",
+        "rmdVisualCollapsedChunks": "",
+        "rmdVisualWrapConfigured": "true",
+        "docOutlineVisible": "0",
+        "rmdVisualModeLocation": "8401:4736.296875"
+    },
+    "folds": "",
+    "lastKnownWriteTime": 1702435251,
+    "encoding": "UTF-8",
+    "collab_server": "",
+    "source_window": "",
+    "last_content_update": 1702435251663,
+    "read_only": false,
+    "read_only_alternatives": []
+}
